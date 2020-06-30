@@ -3,6 +3,7 @@
 ## FAQ
 
 **P1: Los elementos del Payment Wall no se ven con el 'theme' de wordpress Kava**
+
 **R1: Añadir el siguiente CSS personalizado en Wordpress**
 
 ```
